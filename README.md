@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NTIS UI
 
 Next.js application
@@ -132,3 +133,7 @@ npm start
 ## License
 
 [Add your license here]
+=======
+# Frontend_UI
+WaterBil Citizen portal 
+>>>>>>> 45b20a150e9b44bff6904808512308277b52b679
